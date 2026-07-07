@@ -1,0 +1,44 @@
+:root {
+    --bs-primary: #6f42c1;
+    --bs-primary-rgb: 111, 66, 193;
+    --bs-link-color: #6f42c1;
+    --bs-link-hover-color: #59359a;
+}
+
+.btn-primary {
+    background-color: #6f42c1;
+    border-color: #6f42c1;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #59359a;
+    border-color: #59359a;
+}
+
+.bg-primary {
+    background-color: #6f42c1 !important;
+}
+
+.text-primary {
+    color: #6f42c1 !important;
+}
+
+.table-primary {
+    --bs-table-bg: #e2d9f3;
+    --bs-table-border-color: #c9b8e8;
+}
+
+.form-control:focus {
+    border-color: #6f42c1;
+    box-shadow: 0 0 0 0.25rem rgba(111, 66, 193, 0.25);
+}
+
+a {
+    color: #6f42c1;
+}
+
+a:hover {
+    color: #59359a;
+}
